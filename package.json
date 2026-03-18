@@ -1,0 +1,11 @@
+{
+  "name": "orchestrator-ai",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "orchestrator-ai": "./bin/orchestrator-ai.js"
+  },
+  "scripts": {
+    "start": "node ./bin/orchestrator-ai.js"
+  }
+}
